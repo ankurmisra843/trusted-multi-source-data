@@ -15,7 +15,7 @@ RUN keytool -list -cacerts -storepass changeit | grep -c trustedCertEntry
 
 USER airflow
 RUN pip install --no-cache-dir "apache-airflow==3.4.1" \
-    pyspark==4.1.0 delta-spark==4.1.0 confluent-kafka
+    pyspark==4.1.0 delta-spark==4.1.0 confluent-kafka pytest
 
 # Download the Delta and Kafka jars at build time, not on every run
 RUN python -c "from delta import configure_spark_with_delta_pip as c; \

@@ -18,6 +18,11 @@ Then:
 
 API docs: http://localhost:8000/docs
 
+## Data quality tests
+Run the PySpark tests inside the Airflow container:
+
+    docker compose exec airflow pytest -q /opt/project/tests/test_p1_data_quality.py
+
 ## Ports
 | Service | From your machine | From containers |
 |---|---|---|

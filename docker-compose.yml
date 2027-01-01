@@ -53,6 +53,7 @@ services:
       - ./dags:/opt/airflow/dags
       - ./jobs:/opt/project/jobs
       - ./data:/opt/project/data
+      - ./tests:/opt/project/tests
     depends_on:
       postgres: {condition: service_healthy}
       kafka: {condition: service_healthy}
